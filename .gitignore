@@ -1,0 +1,11 @@
+# JetBrains IDE
+.idea/
+
+# CMake build
+cmake-build-*/
+build/
+
+# Compiled files
+*.exe
+*.o
+*.obj
